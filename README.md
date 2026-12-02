@@ -3,7 +3,7 @@
   <a href="https://dessert-kitty.straw.page/">
   <img src="https://i.postimg.cc/653P3Jv3/guideoftehcrumvledstarwpage.png" alt="Alt Text" width="300">
     </a> <a href="https://unhealthy-obsession.atabook.org/">
-  <img src="https://i.postimg.cc/cC5XYC8j/guideofthecrumvledata.png" alt="Alt Text" width="250">
+  <img src="https://i.postimg.cc/cC5XYC8j/guideofthecrumvledata.png" alt="Alt Text" width="270">
     </a>
 
   <p align="center">
