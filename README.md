@@ -1,6 +1,4 @@
-<p align="center">
-<img width="700" alt="image" src="https://i.postimg.cc/sXHpH8DG/divider2.png" />
-</a>
+
 <p align="center">
   <a href="https://dessert-kitty.straw.page/">
   <img src="https://i.postimg.cc/653P3Jv3/guideoftehcrumvledstarwpage.png" alt="Alt Text" width="300">
